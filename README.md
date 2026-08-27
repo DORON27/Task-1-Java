@@ -2,8 +2,11 @@
 ## Java Console Calculator
 
 ## Overview
-Created a Calculator using Java to carry out basic calculations taking user input.
+- Created a Calculator using Java to carry out basic calculations taking user input.
+- Used Switch-case statement for user's choice of calculation.
 
+ ---
+  
 ## Objective
 
 - Writing methods in Java
